@@ -15,3 +15,9 @@ ImageMagick - redimensionar imagem
  Kraken  - lossless
 inypng e o jpegmini
 svgomg - svg 
+
+mozjpeg
+pngnq / pngquant
+
+ZorroSVG
+
